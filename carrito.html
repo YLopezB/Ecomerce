@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -37,39 +37,7 @@
       </aside>
       <main>
         <h2 class="titulo-principal">Carrito de compras</h2>
-        <div class="contenedor-carrito">
-          <p class="carrito-vacio">Tu carrito esta vacio 😔</p>
-          <div class="carrito-productos">
-            <div class="carrito-producto">
-              <img class="carrito-producto-imagen" src="./img/abrigos/01.jpg" alt="" />
-              <div class="carrito-producto-titulo">
-                <small>Titulo</small>
-                <h3>Abrigo 01</h3>
-              </div>
-              <div class="carrito-producto-cantidad">
-                <small>Cantidad</small>
-                <p>1</p>
-              </div>
-              <div class="carrito-producto-precio">
-                <small>Precio</small>
-                <p>$1100</p>
-              </div>
-              <button class="carrito-producto-eliminar">❌</button>
-            </div>
-          </div>
-          <div class="carrito-acciones">
-            <div class="carrito-acciones-izquierda">
-                <button class="carrtio-acciones-vaciar">Vaciar carrito</button>
-            </div>
-            <div class="carrito-acciones-derecha">
-                <div class="carrito-acciones-total">
-                    <p>Total</p>
-                    <p id="total">$3000</p>
-                </div>
-                <button class="carrtio-acciones-comprar">Comprar Ahora</button>
-            </div>
-          </div>
-        </div>
+        <div id="contenedor-carrito" class="contenedor-carrito"></div>
       </main>
     </div>
     <script src="./js/carrito.js"></script>

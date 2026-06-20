@@ -144,7 +144,7 @@ aside {
     background-color: var(--clr-text);
     color: var(--clr-fondo);
     padding: 0.25rem 0.25rem;
-    border-radius: 50%;
+    border-radius: 25%;
     font-size: small;
 }
 
@@ -285,7 +285,7 @@ main {
     text-transform: uppercase;
 }
 
-.carrtio-acciones-vaciar {
+.carrito-acciones-vaciar {
     background-color: var(--clr-fondo);
     color: var(--clr-text);
     padding: 1rem;
@@ -294,7 +294,7 @@ main {
     cursor: pointer;
 }
 
-.carrtio-acciones-comprar {
+.carrito-acciones-comprar {
     background-color: var(--clr-text);
     color:  var(--clr-fondo);
     padding: 1rem;
@@ -303,9 +303,4 @@ main {
     text-transform: uppercase;
     cursor: pointer;
 }
-
-.disable {
-    display: none;
-}
-
 
