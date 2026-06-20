@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="shop" href="./public/shop.png" type="image">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Yeison's shop 🛒</title>
+</head>
+<body>
+    <div class="container">
+        <aside>
+            <header>
+                <h1 class="logo">Yeison's shop 🛎️</h1>
+            </header>
+            <nav>
+                <ul class="menu">
+                    <li><button id="todos" class="boton-menu boton-categoria active">♦️ Todos los productos</button></li>
+                    <li><button id="abrigos" class="boton-menu boton-categoria">🧥 Abrigos</button></li>
+                    <li><button id="camisetas" class="boton-menu boton-categoria">👔 Camisas</button></li>
+                    <li><button id="pantalones" class="boton-menu boton-categoria">👖 Pantalones</button></li>
+                    <li><a class="boton-menu boton-carrito" href="./carrito.html">🛒 Carrito <span class="numero-carrito">01</span></a></li>
+                </ul>
+            </nav>
+            <footer>
+                <p>© 2025 Yeison's shop</p>
+            </footer>
+        </aside>
+        <main>
+            <h2 class="titulo-principal" id="titulo-principal">Todos los productos</h2>
+            <div class="contenedor-productos" id="contenedor-productos">
+            </div>
+        </main>
+    </div>
+    <script src="./js/index.js"></script>
+</body>
+</html>
